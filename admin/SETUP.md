@@ -1,0 +1,2 @@
+# Konfiguracja
+Dodaj aplikację Web w projekcie Firebase eryndor-wiki i wpisz jej publiczną konfigurację SDK do firebase-config.json. Włącz Email/Password w Authentication, utwórz jednego administratora, dodaj lord2896.github.io do authorized domains. Utwórz Firestore w trybie production. Reguły: domyślnie odmowa; dla /events/{id} allow read, write: if request.auth != null && request.auth.uid == 'UID_ADMINA';. Nie publikuj hasła ani klucza service account. Panel zapisuje do Firestore; synchronizacja do events.json i FCM nie są jeszcze podłączone.

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "events": [
+    {
+      "id": "calendar-test-20261128",
+      "start": "2026-11-29T18:00:00+01:00",
+      "end": "2026-11-29T19:00:00+01:00",
+      "pl": {
+        "title": "Test kalendarza (nie jest to prawdziwy event)",
+        "description": "Wpis techniczny do sprawdzenia aktualizacji Wiki."
+      },
+      "en": {
+        "title": "Calendar test (not a real event)",
+        "description": "Technical entry for testing Wiki updates."
+      }
+    }
+  ]
+}

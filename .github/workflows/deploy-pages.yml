@@ -7,6 +7,8 @@ on:
     branches: [main]
     paths:
       - 'articles.json'
+      - 'events.json'
+      - 'admin/**'
       - 'translations/**'
       - 'build_pages.py'
       - 'render_backpacks.py'
@@ -33,6 +35,11 @@ jobs:
         run: python3 -m pip install 'Pillow>=10,<13' 'numpy>=1.26,<3'
       - name: Validate and build JSON content
         run: python3 build_pages.py
+      - name: Copy calendar and admin panel
+        run: |
+          python3 -m json.tool events.json >/dev/null
+          cp events.json _site/events.json
+          cp -r admin _site/admin
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
