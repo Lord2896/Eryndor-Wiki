@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 21,
+  "revision": 22,
   "articles": {
     "wiki-guide": {
       "sourceUpdatedAt": "2026-10-15T09:08:07.205Z",
@@ -410,15 +410,15 @@
     },
     "sheep-football": {
       "title": "Sheep Football",
-      "summary": "Virtual league, match and champion bets, and the stories of 16 clubs.",
+      "summary": "Virtual league, match and champion bets, and results history.",
       "tags": [
         "Sheep Football",
         "Bookmaker",
         "League"
       ],
       "search": "sheep football bookmaker bets matches champion standings clubs",
-      "content": "<p><strong>Sheep Football</strong> is Eryndor's simulated sports league. Follow results, support clubs and place bets using in-game currency. You do not control the players.</p><h3>The season</h3><p>16 clubs play 15 rounds of 8 matches, for 120 matches in total. Each club plays every other club once. A win earns 3 points, a draw 1 and a loss 0. Default sessions take place at 17:00 and 21:00.</p><h3>Match bets</h3><p>Open the panel with <button data-copy=\"/bukmacher\">/bukmacher</button>. Choose a stake and outcome: 1 — home win, X — draw, 2 — away win. One bet per match, up to 3000 Pokédollars. Betting closes 5 minutes before the session by default.</p><p>Example: a stake of 100 at odds of 2.50 returns 250 if successful. An unsuccessful bet loses the stake. Claim winnings in the panel even after returning to the server.</p><h3>Season champion</h3><p>Before the first round, you may bet on one future champion, up to 7500 Pokédollars. Settlement takes place at the end of the season. The panel includes standings, results and season history.</p><h3>Clubs and their stories</h3><p>Each club has its own tradition in Eryndor.</p><h4>AZ Aldermar</h4><p>Founded by merchants who organized matches during market fairs.</p><h4>Brumwald Dor'Thmun</h4><p>Born in mining settlements where matches marked the end of the working week.</p><h4>Aris-Tenal</h4><p>A team of old academies with a tradition of tactical play.</p><h4>Bavarheim</h4><p>Craftspeople founded the club during an annual guild festival.</p><h4>Mancreek United</h4><p>Formed by uniting several Kragga teams from the wetlands.</p><h4>Sauragoza</h4><p>Zashara founded the club along old caravan routes.</p><h4>Wrexgob</h4><p>This Kragga team began with spontaneous matches in settlement squares.</p><h4>Bar'Ce-Var</h4><p>The club emerged among merchants and guards of the southern roads.</p><h4>Marseilleth</h4><p>Dockworkers formed a team for local competitions.</p><h4>Royal Mondrinth</h4><p>The club grew out of tournaments sponsored by court patrons.</p><h4>Inter Gor-Dum</h4><p>Mountain settlements joined forces to field a shared team.</p><h4>Prassaia Saint Grundal</h4><p>Founded by participants in annual fairs and festivals.</p><h4>Atletico Valoria</h4><p>Represents the tradition of sporting gatherings on Valoria's green plains.</p><h4>Liverwood</h4><p>Forest settlers held their first matches in woodland clearings.</p><h4>Portoheim</h4><p>A team of sailors who played between voyages.</p><h4>Chelsenburg</h4><p>The club grew from rivalries between town districts.</p>",
-      "sourceUpdatedAt": "2026-11-30T10:30:33.000Z"
+      "content": "<p><strong>Sheep Football</strong> is Eryndor's simulated sports league. Follow results, support clubs and place bets using in-game currency. You do not control the players.</p><h3>The season</h3><p>16 clubs play 15 rounds of 8 matches, for 120 matches in total. Each club plays every other club once. A win earns 3 points, a draw 1 and a loss 0. Default sessions take place at 17:00 and 21:00.</p><h3>Match bets</h3><p>Talk to the bookmaker NPC to open the betting panel. You can bet on either team winning or on a draw. You may place one bet per match, up to 3000 Pokédollars. Betting closes 5 minutes before the session by default.</p><p>Example: a stake of 100 at odds of 2.50 returns 250 if successful. An unsuccessful bet loses the stake. Claim winnings in the panel even after returning to the server.</p><h3>Season champion</h3><p>Before the first round, you may bet on one future champion, up to 7500 Pokédollars. Settlement takes place at the end of the season. The panel includes standings, results and season history.</p>",
+      "sourceUpdatedAt": "2026-11-30T11:26:30.000Z"
     }
   },
   "downloads": {}

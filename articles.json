@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 51,
+  "revision": 52,
   "articles": [
     {
       "id": "wiki-guide",
@@ -508,15 +508,15 @@
       "cat": "Mechaniki",
       "icon": "⚽",
       "title": "Owcza Piłka",
-      "summary": "Wirtualna liga, zakłady meczowe, mistrz sezonu i historie 16 klubów.",
+      "summary": "Wirtualna liga, zakłady meczowe, mistrz sezonu i historia wyników.",
       "tags": [
         "Owcza Piłka",
         "Bukmacher",
         "Liga"
       ],
       "search": "owcza piłka bukmacher zakłady mecze mistrz tabela kluby",
-      "content": "<p><strong>Owcza Piłka</strong> to symulowana liga sportowa Eryndoru. Możesz śledzić wyniki, kibicować klubom i obstawiać spotkania za walutę gry. Nie sterujesz zawodnikami.</p><h3>Sezon</h3><p>16 klubów rozgrywa 15 kolejek, po 8 meczów każda — łącznie 120 spotkań. Każdy gra z każdym raz. Zwycięstwo daje 3 punkty, remis 1, porażka 0. Domyślne sesje odbywają się o 17:00 i 21:00.</p><h3>Zakłady</h3><p>Otwórz panel poleceniem <button data-copy=\"/bukmacher\">/bukmacher</button>. Wybierz stawkę i typ: 1 — zwycięstwo gospodarzy, X — remis, 2 — zwycięstwo gości. Możesz złożyć jeden zakład na mecz, maksymalnie 3000 ₽. Zakłady zamykają się domyślnie 5 minut przed sesją.</p><p>Przykład: stawka 100 ₽ przy kursie 2,50 daje 250 ₽ wypłaty przy trafieniu. Nietrafiony zakład oznacza utratę stawki. Wygrane odbierzesz w panelu także po powrocie na serwer.</p><h3>Mistrz sezonu</h3><p>Przed pierwszą kolejką możesz obstawić jednego przyszłego mistrza, maksymalnie za 7500 ₽. Rozliczenie następuje po zakończeniu sezonu. Panel pozwala przeglądać tabelę, wyniki i historię sezonów.</p><h3>Kluby i ich historie</h3><p>Każdy klub ma własną tradycję w świecie Eryndoru.</p><h4>AZ Aldermar</h4><p>Klub założony przez kupców, którzy organizowali mecze podczas targów.</p><h4>Brumwald Dor'Thmun</h4><p>Wywodzi się z górniczych osad, gdzie mecze kończyły tydzień pracy.</p><h4>Aris-Tenal</h4><p>Drużyna dawnych akademii, słynąca z zamiłowania do taktyki.</p><h4>Bavarheim</h4><p>Rzemieślnicy stworzyli klub podczas dorocznego święta cechów.</p><h4>Mancreek United</h4><p>Powstał z połączenia kilku drużyn Kragga znad mokradeł.</p><h4>Sauragoza</h4><p>Zashara założyli klub przy dawnych szlakach karawan.</p><h4>Wrexgob</h4><p>Drużyna Kragga zaczynała od spontanicznych meczów na placach osad.</p><h4>Bar'Ce-Var</h4><p>Klub narodził się wśród kupców i strażników południowych traktów.</p><h4>Marseilleth</h4><p>Portowi robotnicy stworzyli drużynę dla lokalnych rozgrywek.</p><h4>Royal Mondrinth</h4><p>Klub wywodzi się z turniejów organizowanych przez dworskich patronów.</p><h4>Inter Gor-Dum</h4><p>Górskie osady połączyły siły, by wystawić wspólną drużynę.</p><h4>Prassaia Saint Grundal</h4><p>Założony przez uczestników dorocznych jarmarków i festynów.</p><h4>Atletico Valoria</h4><p>Reprezentuje tradycję sportowych spotkań na zielonych równinach Valorii.</p><h4>Liverwood</h4><p>Leśni osadnicy urządzali pierwsze mecze na polanach.</p><h4>Portoheim</h4><p>Drużyna żeglarzy, którzy rozgrywali mecze między rejsami.</p><h4>Chelsenburg</h4><p>Klub wyrósł z rywalizacji miejskich dzielnic.</p>",
-      "updatedAt": "2026-11-30T10:30:33.000Z"
+      "content": "<p><strong>Owcza Piłka</strong> to symulowana liga sportowa Eryndoru. Możesz śledzić wyniki, kibicować klubom i obstawiać spotkania za walutę gry. Nie sterujesz zawodnikami.</p><h3>Sezon</h3><p>16 klubów rozgrywa 15 kolejek, po 8 meczów każda — łącznie 120 spotkań. Każdy gra z każdym raz. Zwycięstwo daje 3 punkty, remis 1, porażka 0. Domyślne sesje odbywają się o 17:00 i 21:00.</p><h3>Zakłady</h3><p>Porozmawiaj z NPC bukmachera, aby otworzyć panel zakładów. Możesz obstawić zwycięstwo jednej z drużyn lub remis. Na każdy mecz możesz złożyć jeden zakład, maksymalnie 3000 ₽. Zakłady zamykają się domyślnie 5 minut przed sesją.</p><p>Przykład: stawka 100 ₽ przy kursie 2,50 daje 250 ₽ wypłaty przy trafieniu. Nietrafiony zakład oznacza utratę stawki. Wygrane odbierzesz w panelu także po powrocie na serwer.</p><h3>Mistrz sezonu</h3><p>Przed pierwszą kolejką możesz obstawić jednego przyszłego mistrza, maksymalnie za 7500 ₽. Rozliczenie następuje po zakończeniu sezonu. Panel pozwala przeglądać tabelę, wyniki i historię sezonów.</p>",
+      "updatedAt": "2026-11-30T11:26:30.000Z"
     }
   ],
   "downloads": []
