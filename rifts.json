@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "available": false,
-  "active": "",
+  "available": true,
+  "active": "treasure",
   "modifiers": [],
-  "updatedAt": null
+  "updatedAt": "2026-12-06T11:57:55.970222300Z"
 }
