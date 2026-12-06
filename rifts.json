@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "available": true,
-  "active": "shiny",
+  "active": "treasure",
   "modifiers": [
-    "giants"
+    "gravity"
   ],
-  "updatedAt": "2026-12-06T12:12:53.933575600Z"
+  "updatedAt": "2026-12-06T12:36:23.451794500Z"
 }
