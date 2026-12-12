@@ -131,27 +131,6 @@
       }
     },
     {
-      "id": "99d2181e-f215-4d4e-a29b-e73866e6abb4-2026-12-17",
-      "sourceId": "99d2181e-f215-4d4e-a29b-e73866e6abb4",
-      "originalDate": "2026-12-17",
-      "date": "2026-12-17",
-      "start": "2026-12-16T23:00:00Z",
-      "end": "2026-12-17T23:00:00Z",
-      "allDay": true,
-      "hasEnd": false,
-      "kind": "special",
-      "place": "",
-      "rewards": "",
-      "pl": {
-        "title": "TEST444",
-        "description": ""
-      },
-      "en": {
-        "title": "TEST444",
-        "description": ""
-      }
-    },
-    {
       "id": "5d8df53e-4a70-4b9f-913c-18c5a487b123-2026-12-17",
       "sourceId": "5d8df53e-4a70-4b9f-913c-18c5a487b123",
       "originalDate": "2026-12-17",
