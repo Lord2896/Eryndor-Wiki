@@ -131,6 +131,27 @@
       }
     },
     {
+      "id": "auto-sheep-league-finale-2026-12-17",
+      "sourceId": "auto-sheep-league-finale",
+      "originalDate": "2026-12-17",
+      "date": "2026-12-17",
+      "start": "2026-12-17T20:00:00Z",
+      "end": "2026-12-17T20:01:00Z",
+      "allDay": false,
+      "hasEnd": false,
+      "kind": "special",
+      "place": "",
+      "rewards": "",
+      "pl": {
+        "title": "Zakończenie ligi Owczej Piłki",
+        "description": "Sezon 2 — ostatnia kolejka i rozstrzygnięcie ligi. Termin planowany."
+      },
+      "en": {
+        "title": "Zakończenie ligi Owczej Piłki",
+        "description": "Sezon 2 — ostatnia kolejka i rozstrzygnięcie ligi. Termin planowany."
+      }
+    },
+    {
       "id": "rift-2026-12-21",
       "sourceId": "rift",
       "originalDate": "2026-12-21",
