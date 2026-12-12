@@ -131,27 +131,6 @@
       }
     },
     {
-      "id": "22b89db0-cc1a-4f69-ab80-9c8820c20941-2026-12-18",
-      "sourceId": "22b89db0-cc1a-4f69-ab80-9c8820c20941",
-      "originalDate": "2026-12-18",
-      "date": "2026-12-18",
-      "start": "2026-12-17T23:00:00Z",
-      "end": "2026-12-18T23:00:00Z",
-      "allDay": true,
-      "hasEnd": false,
-      "kind": "special",
-      "place": "",
-      "rewards": "",
-      "pl": {
-        "title": "Wojny magazynowe",
-        "description": ""
-      },
-      "en": {
-        "title": "Wojny magazynowe",
-        "description": ""
-      }
-    },
-    {
       "id": "rift-2026-12-21",
       "sourceId": "rift",
       "originalDate": "2026-12-21",
