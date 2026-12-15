@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "timezone": "Europe/Warsaw",
-  "from": "2026-11-14",
-  "to": "2027-03-14",
+  "from": "2026-11-15",
+  "to": "2027-03-15",
   "events": [
     {
       "id": "rift-2026-12-07",
@@ -904,6 +904,27 @@
       },
       "en": {
         "title": "Grandmaster rotation",
+        "description": ""
+      }
+    },
+    {
+      "id": "rift-2027-03-15",
+      "sourceId": "rift",
+      "originalDate": "2027-03-15",
+      "date": "2027-03-15",
+      "start": "2027-03-14T23:00:00Z",
+      "end": "2027-03-15T23:00:00Z",
+      "allDay": true,
+      "hasEnd": false,
+      "kind": "recurring",
+      "place": "",
+      "rewards": "",
+      "pl": {
+        "title": "Rotacja Szczelin",
+        "description": ""
+      },
+      "en": {
+        "title": "Rift rotation",
         "description": ""
       }
     }
