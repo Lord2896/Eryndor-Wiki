@@ -152,27 +152,6 @@
       }
     },
     {
-      "id": "auto-sheep-league-finale-2026-12-21",
-      "sourceId": "auto-sheep-league-finale",
-      "originalDate": "2026-12-21",
-      "date": "2026-12-21",
-      "start": "2026-12-21T18:18:00Z",
-      "end": "2026-12-21T18:19:00Z",
-      "allDay": false,
-      "hasEnd": false,
-      "kind": "special",
-      "place": "",
-      "rewards": "",
-      "pl": {
-        "title": "Zakończenie ligi Owczej Piłki",
-        "description": "Sezon 2 — ostatnia kolejka i rozstrzygnięcie ligi. Termin planowany."
-      },
-      "en": {
-        "title": "Zakończenie ligi Owczej Piłki",
-        "description": "Sezon 2 — ostatnia kolejka i rozstrzygnięcie ligi. Termin planowany."
-      }
-    },
-    {
       "id": "race-2026-12-22",
       "sourceId": "race",
       "originalDate": "2026-12-22",
@@ -233,6 +212,27 @@
       "en": {
         "title": "Rift rotation",
         "description": ""
+      }
+    },
+    {
+      "id": "auto-sheep-league-finale-2026-12-28",
+      "sourceId": "auto-sheep-league-finale",
+      "originalDate": "2026-12-28",
+      "date": "2026-12-28",
+      "start": "2026-12-28T20:00:00Z",
+      "end": "2026-12-28T20:01:00Z",
+      "allDay": false,
+      "hasEnd": false,
+      "kind": "special",
+      "place": "",
+      "rewards": "",
+      "pl": {
+        "title": "Zakończenie ligi Owczej Piłki",
+        "description": "Sezon 3 — ostatnia kolejka i rozstrzygnięcie ligi. Termin planowany."
+      },
+      "en": {
+        "title": "Zakończenie ligi Owczej Piłki",
+        "description": "Sezon 3 — ostatnia kolejka i rozstrzygnięcie ligi. Termin planowany."
       }
     },
     {
