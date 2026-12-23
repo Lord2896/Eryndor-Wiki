@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "timezone": "Europe/Warsaw",
-  "from": "2026-11-22",
-  "to": "2027-03-22",
+  "from": "2026-11-23",
+  "to": "2027-03-23",
   "events": [
     {
       "id": "rift-2026-12-07",
@@ -988,6 +988,27 @@
       },
       "en": {
         "title": "Rift rotation",
+        "description": ""
+      }
+    },
+    {
+      "id": "race-2027-03-23",
+      "sourceId": "race",
+      "originalDate": "2027-03-23",
+      "date": "2027-03-23",
+      "start": "2027-03-23T19:00:00Z",
+      "end": "2027-03-23T19:01:00Z",
+      "allDay": false,
+      "hasEnd": false,
+      "kind": "recurring",
+      "place": "",
+      "rewards": "",
+      "pl": {
+        "title": "Reset tygodniowego toru",
+        "description": ""
+      },
+      "en": {
+        "title": "Weekly race reset",
         "description": ""
       }
     }
