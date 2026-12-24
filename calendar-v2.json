@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "timezone": "Europe/Warsaw",
-  "from": "2026-11-23",
-  "to": "2027-03-23",
+  "from": "2026-11-24",
+  "to": "2027-03-24",
   "events": [
     {
       "id": "rift-2026-12-07",
