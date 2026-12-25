@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "timezone": "Europe/Warsaw",
-  "from": "2026-11-24",
-  "to": "2027-03-24",
+  "from": "2026-11-25",
+  "to": "2027-03-25",
   "events": [
     {
       "id": "rift-2026-12-07",
@@ -215,27 +215,6 @@
       }
     },
     {
-      "id": "auto-sheep-league-finale-2026-12-29",
-      "sourceId": "auto-sheep-league-finale",
-      "originalDate": "2026-12-29",
-      "date": "2026-12-29",
-      "start": "2026-12-29T16:00:00Z",
-      "end": "2026-12-29T16:01:00Z",
-      "allDay": false,
-      "hasEnd": false,
-      "kind": "special",
-      "place": "",
-      "rewards": "",
-      "pl": {
-        "title": "Zakończenie ligi Owczej Piłki",
-        "description": "Sezon 3 — ostatnia kolejka i rozstrzygnięcie ligi. Termin planowany."
-      },
-      "en": {
-        "title": "Zakończenie ligi Owczej Piłki",
-        "description": "Sezon 3 — ostatnia kolejka i rozstrzygnięcie ligi. Termin planowany."
-      }
-    },
-    {
       "id": "race-2026-12-29",
       "sourceId": "race",
       "originalDate": "2026-12-29",
@@ -254,6 +233,27 @@
       "en": {
         "title": "Weekly race reset",
         "description": ""
+      }
+    },
+    {
+      "id": "auto-sheep-league-finale-2026-12-29",
+      "sourceId": "auto-sheep-league-finale",
+      "originalDate": "2026-12-29",
+      "date": "2026-12-29",
+      "start": "2026-12-29T20:00:00Z",
+      "end": "2026-12-29T20:01:00Z",
+      "allDay": false,
+      "hasEnd": false,
+      "kind": "special",
+      "place": "",
+      "rewards": "",
+      "pl": {
+        "title": "Zakończenie ligi Owczej Piłki",
+        "description": "Sezon 3 — ostatnia kolejka i rozstrzygnięcie ligi. Termin planowany."
+      },
+      "en": {
+        "title": "Zakończenie ligi Owczej Piłki",
+        "description": "Sezon 3 — ostatnia kolejka i rozstrzygnięcie ligi. Termin planowany."
       }
     },
     {
@@ -1009,6 +1009,27 @@
       },
       "en": {
         "title": "Weekly race reset",
+        "description": ""
+      }
+    },
+    {
+      "id": "champion-2027-03-25",
+      "sourceId": "champion",
+      "originalDate": "2027-03-25",
+      "date": "2027-03-25",
+      "start": "2027-03-24T23:00:00Z",
+      "end": "2027-03-25T23:00:00Z",
+      "allDay": true,
+      "hasEnd": false,
+      "kind": "recurring",
+      "place": "",
+      "rewards": "",
+      "pl": {
+        "title": "Rotacja Arcymistrza",
+        "description": ""
+      },
+      "en": {
+        "title": "Grandmaster rotation",
         "description": ""
       }
     }
