@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "timezone": "Europe/Warsaw",
-  "from": "2026-11-25",
-  "to": "2027-03-25",
+  "from": "2026-11-26",
+  "to": "2027-03-26",
   "events": [
     {
       "id": "rift-2026-12-07",
@@ -236,12 +236,12 @@
       }
     },
     {
-      "id": "auto-sheep-league-finale-2026-12-29",
+      "id": "auto-sheep-league-finale-2026-12-30",
       "sourceId": "auto-sheep-league-finale",
-      "originalDate": "2026-12-29",
-      "date": "2026-12-29",
-      "start": "2026-12-29T20:00:00Z",
-      "end": "2026-12-29T20:01:00Z",
+      "originalDate": "2026-12-30",
+      "date": "2026-12-30",
+      "start": "2026-12-30T16:00:00Z",
+      "end": "2026-12-30T16:01:00Z",
       "allDay": false,
       "hasEnd": false,
       "kind": "special",
